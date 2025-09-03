@@ -1,0 +1,14 @@
+.style{
+    background-color: rgb(255, 255, 255);
+    
+}
+.row{
+    border: solid 1px rgb(0, 0, 0);
+}
+#input{
+    height: 50px;
+    width: 300px;
+    border: 1px;
+    background-color: rgb(164, 164, 164);
+    text-decoration-color: white;
+}
